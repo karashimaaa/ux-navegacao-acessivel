@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Checklist de UX e Acessibilidade</title>
+</head>
+<body>
+    <a href="#conteudo-principal" class="pular-link">Ir para o conteúdo principal</a>
+
+    <header class="cabecalho">
+        <h1>Guia Prático de Interface Acessível</h1>
+        <p>Boas práticas de usabilidade e inclusão na web</p>
+        <button type="button" id="btn-contraste" onclick="document.body.classList.toggle('alto-contraste')">
+            Alternar alto contraste
+        </button>
+    </header>
+
+    <main id="conteudo-principal" class="painel">
+        <section class="bloco" aria-label="Checklist de acessibilidade">
+            <h2>Checklist rápido de inclusão</h2>
+            <ul class="lista-check">
+                <li>
+                    <input type="checkbox" id="item1">
+                    <label for="item1">Texto alternativo descritivo em imagens informativas</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="item2">
+                    <label for="item2">Contraste mínimo adequado entre texto e plano de fundo</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="item3">
+                    <label for="item3">Ordem lógica de foco ao navegar com a tecla Tab</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="item4">
+                    <label for="item4">Rótulos (label) associados a todos os campos de formulário</label>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Projeto desenvolvido em UX e acessibilidade: desenvolvendo interfaces inclusivas</p>
+    </footer>
+</body>
+</html>
